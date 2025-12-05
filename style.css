@@ -1,0 +1,45 @@
+#g{
+  animation: mov 2s infinite;
+}
+@keyframes mov {
+  50%{
+    transform: translatey(30px);
+  }
+  50%{
+    transform: translatey(-30px);
+  }
+}
+#g:nth-child(1) {
+  animation-duration: 2200ms; 
+  animation-delay: 100ms;
+}
+
+#g:nth-child(2) {
+  animation-duration: 2300ms; 
+  animation-delay: 200ms;
+}
+
+#g:nth-child(3) {
+  animation-duration: 2400ms; 
+  animation-delay: 300ms;
+}
+#g:nth-child(4) {
+  animation-duration: 2500ms; 
+  animation-delay: 400ms;
+}
+#g:nth-child(5) {
+  animation-duration: 2600ms; 
+  animation-delay: 500ms;
+}
+#g:nth-child(6) {
+  animation-duration: 2700ms; 
+  animation-delay: 600ms;
+}
+#g:nth-child(7) {
+  animation-duration: 2800ms; 
+  animation-delay: 700ms;
+}
+#g:nth-child(8) {
+  animation-duration: 2900ms; 
+  animation-delay: 700ms;
+}
